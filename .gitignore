@@ -1,0 +1,47 @@
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments and notebooks
+.venv/
+venv/
+env/
+.env
+.env.*
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Generated model artifacts. Metric JSON summaries remain trackable.
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.ckpt
+checkpoints/*.npz
+
+# Keep report artifacts visible in GitHub README.
+!report/
+!report/*.md
+!report/*.pdf
+!report/figures/
+!report/figures/*.png
